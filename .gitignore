@@ -2,3 +2,7 @@ _notes
 
 # System files
 .DS_Store
+
+# Environment
+.venv/
+.env
